@@ -9,12 +9,12 @@ public class HarvestBatch {
         this.weightKg = weightKg;
     }
 
-    public int getBatchId() { return batchId;}
-    public String getCropName() {return cropName;}
-    public double getWeightKg() {return weightKg;}
+    public int getBatchId() { return batchId; }
+    public String getCropName() { return cropName; }
+    public double getWeightKg() { return weightKg; }
 
     @Override
     public String toString() {
-        return batchId + " • " + cropName + " • " + weightKg + " kg";
+        return "Batch ID: " + batchId + "\nCrop: " + cropName + "\nWeight: " + weightKg + " kg";
     }
 }
